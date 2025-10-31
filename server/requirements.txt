@@ -1,0 +1,24 @@
+# Django Framework
+django==4.2.5
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+
+# Database Connector
+psycopg2-binary==2.9.9
+
+# Code Analysis & AST Parsing
+tree-sitter
+tree-sitter-python
+tree-sitter-cpp
+tree-sitter-java
+
+# Machine Learning & AI
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+transformers
+
+# Docker for code execution and fuzzing
+docker
